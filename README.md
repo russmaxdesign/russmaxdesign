@@ -19,11 +19,12 @@
 
 ## Accessibility resources
 
+- [Test exercises](https://intopia.github.io/exercise/testing.html)
+- [Accessibility articles](https://www.maxdesign.com.au/) – Technical articles, research and practical examples.
 - [Accessible forms](https://github.com/russmaxdesign/accessible-forms) – HTML test cases for different screen reader and browser combinations.
 - [ARIA roles](https://github.com/russmaxdesign/aria-roles) – A reference for WAI-ARIA roles.
 - [ARIA states and properties](https://github.com/russmaxdesign/aria-states-properties) – A reference for ARIA attributes.
 - [HTML elements and accessible names](https://github.com/russmaxdesign/html-elements-names) – How HTML elements can be named.
-- [Accessibility articles](https://www.maxdesign.com.au/) – Technical articles, research and practical examples.
 
 ## Accessibility training
 
@@ -36,4 +37,3 @@ I develop accessibility training for designers, developers, content authors and 
 
 - [Max Design](https://www.maxdesign.com.au/)
 - [LinkedIn](https://www.linkedin.com/in/russweakley/)
-- [Test exercises](https://intopia.github.io/exercise/testing.html)
