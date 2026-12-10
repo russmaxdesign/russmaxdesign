@@ -19,7 +19,7 @@
 
 ## Accessibility resources
 
-- [Test exercises](https://intopia.github.io/exercise/testing.html)
+- [Test exercises](https://intopia.github.io/exercise/testing.html) - Pages to test specific aspects about HTML markup and accessibility features.
 - [Accessibility articles](https://www.maxdesign.com.au/) – Technical articles, research and practical examples.
 - [Accessible forms](https://github.com/russmaxdesign/accessible-forms) – HTML test cases for different screen reader and browser combinations.
 - [ARIA roles](https://github.com/russmaxdesign/aria-roles) – A reference for WAI-ARIA roles.
