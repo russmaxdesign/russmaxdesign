@@ -17,6 +17,8 @@
 ![Accessibility testing](https://img.shields.io/badge/Accessibility_testing-005A9C?style=for-the-badge)
 ![Inclusive learning](https://img.shields.io/badge/Inclusive_learning-005A9C?style=for-the-badge)
 
+`Digital accessibility` `WCAG` `WAI-ARIA` `HTML` `Assistive technology` `Accessibility testing` `Inclusive learning`
+
 ## Accessibility resources
 
 - [Test exercises](https://intopia.github.io/exercise/testing.html) – Pages to test specific aspects about HTML markup and accessibility features.
