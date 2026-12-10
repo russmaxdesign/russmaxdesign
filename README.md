@@ -8,15 +8,6 @@
 
 ## Areas of expertise
 
-![Digital accessibility](https://img.shields.io/badge/Digital_accessibility-005A9C?style=for-the-badge)
-![WCAG](https://img.shields.io/badge/WCAG-005A9C?style=for-the-badge)
-![WAI-ARIA](https://img.shields.io/badge/WAI--ARIA-005A9C?style=for-the-badge)
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white)
-![Assistive technology](https://img.shields.io/badge/Assistive_technology-005A9C?style=for-the-badge)
-![Accessibility testing](https://img.shields.io/badge/Accessibility_testing-005A9C?style=for-the-badge)
-![Inclusive learning](https://img.shields.io/badge/Inclusive_learning-005A9C?style=for-the-badge)
-
 `Digital accessibility` `WCAG` `WAI-ARIA` `HTML` `Assistive technology` `Accessibility testing` `Inclusive learning`
 
 ## Accessibility resources
