@@ -12,6 +12,7 @@ Digital accessibility, WCAG, WAI-ARIA, HTML, assistive technology, accessibility
 
 - [Test exercises](https://intopia.github.io/exercise/testing.html) – Pages to test specific aspects of HTML markup and accessibility features.
 - [Testing bookmarklets](https://github.com/Intopia/intopia-testing-bookmarklets) – Bookmarklets that highlight HTML and ARIA features directly on a page.
+- [Playwright testing](https://github.com/Intopia/playwright-testing) – Playwright testing – Examples of accessibility testing with Playwright.
 - [Accessible forms](https://russmaxdesign.github.io/accessible-forms/) – HTML test cases for different screen reader and browser combinations.
 - [ARIA roles](https://russmaxdesign.github.io/aria-roles/) – A reference for WAI-ARIA roles.
 - [ARIA states and properties](https://russmaxdesign.github.io/aria-states-properties/) – A reference for ARIA attributes, including when they were introduced.
