@@ -23,13 +23,6 @@ Digital accessibility, WCAG, WAI-ARIA, HTML, assistive technology, accessibility
 
 Head of Inclusive training at [Intopia](https://intopia.digital/)
 
-More about our accessibility training:
+We offer [self-paced eLearning](https://learn.intopia.digital/) and [instructor-led training](https://intopia.digital/services/accessibility-training/all-courses/).
 
-- [Intopia Learn](https://learn.intopia.digital/)
-- [All Intopia accessibility courses](https://intopia.digital/services/accessibility-training/all-courses/)
-
-Interested in training for your team? Email me at [russ@maxdesign.com.au](mailto:russ@maxdesign.com.au).
-
-## Other places
-
-- [LinkedIn](https://www.linkedin.com/in/russweakley/)
+Interested in training for your team? [Contact us](https://intopia.digital/contact-us/).
