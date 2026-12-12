@@ -19,13 +19,17 @@ Digital accessibility, WCAG, WAI-ARIA, HTML, assistive technology, accessibility
 - [HTML elements and accessible names](https://russmaxdesign.github.io/html-elements-names/) – How HTML elements can be named.
 - [Accessibility articles](https://www.maxdesign.com.au/) – Technical articles, research and practical examples.
 
-## Accessibility training
+## Current role
+
+Head of Inclusive training at [Intopia](https://intopia.digital/)
+
+### Accessibility training at Intopia
 
 - [Intopia Learn](https://learn.intopia.digital/)
 - [All Intopia accessibility courses](https://intopia.digital/services/accessibility-training/all-courses/)
 
 Interested in training for your team? Email me at [russ@maxdesign.com.au](mailto:russ@maxdesign.com.au).
 
-## Find me elsewhere
+## LinkedIn
 
 - [LinkedIn](https://www.linkedin.com/in/russweakley/)
